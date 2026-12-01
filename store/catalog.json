@@ -180,8 +180,8 @@
       ],
       "status": "live",
       "added": "2026-11-20",
-      "versionCode": 27,
-      "version": "1.5.5"
+      "versionCode": 28,
+      "version": "1.5.6"
     },
     {
       "id": "messages",
@@ -251,8 +251,8 @@
       ],
       "status": "live",
       "added": "2026-11-20",
-      "versionCode": 13,
-      "version": "0.1.8"
+      "versionCode": 14,
+      "version": "0.1.9"
     },
     {
       "id": "navbar",
@@ -322,8 +322,8 @@
       ],
       "status": "live",
       "added": "2026-11-20",
-      "versionCode": 5012,
-      "version": "0.4.3"
+      "versionCode": 5013,
+      "version": "0.4.4"
     },
     {
       "id": "keyboard",
