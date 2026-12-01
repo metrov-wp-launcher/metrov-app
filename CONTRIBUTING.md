@@ -4,7 +4,7 @@ This repo doesn't have the source code, so helping here means good bug reports a
 
 ## Before you open an issue
 
-- **Update Metrov first.** The bug might already be fixed.
+- **Update METROV first.** The bug might already be fixed.
 - **Search the issues**, open and closed. Closed ones sometimes have a workaround.
 - **One issue per problem.** If you found three bugs, open three issues. It's much easier for me to track and close them one by one.
 
@@ -12,7 +12,7 @@ This repo doesn't have the source code, so helping here means good bug reports a
 
 The more I can reproduce it, the faster I can fix it. Try to include:
 
-- Metrov version (Settings > About)
+- METROV version (Settings > About)
 - Phone model and Android version, plus the skin if it's not stock (One UI, MIUI/HyperOS, ColorOS, ...)
 - Exact steps to make it happen
 - What you expected and what actually happened

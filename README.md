@@ -1,6 +1,6 @@
-# 📱 Metrov Launcher
+# 📱 METROV Launcher
 
-Feedback, bug reports and feature requests for **Metrov Launcher**, a tile-based home screen for Android with big type, flat colors and live tiles.
+Feedback, bug reports and feature requests for **METROV Launcher**, a tile-based home screen for Android with big type, flat colors and live tiles.
 
 <a href="https://play.google.com/store/apps/details?id=com.tuzkituan.metrov"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60"></a>
 
@@ -10,7 +10,7 @@ Feedback, bug reports and feature requests for **Metrov Launcher**, a tile-based
 
 ## 🙏 A quick heads up
 
-Just so you know, Metrov is made by one person. That's me. I do the coding, the design, the testing, the Play Store stuff and the replies here, all in my free time.
+Just so you know, METROV is made by one person. That's me. I do the coding, the design, the testing, the Play Store stuff and the replies here, all in my free time.
 
 I do read every bug report and feature request, I promise. But honestly, I'm pretty lazy about updating the tickets. So an issue might sit there with no label and no reply for a while, and then one day the fix just shows up in an update. Or I close a bunch of old ones all at once when I finally remember.
 
@@ -18,7 +18,7 @@ If your issue looks ignored, it probably isn't. Please be patient with me, and t
 
 ---
 
-## 📌 What is Metrov?
+## 📌 What is METROV?
 
 A launcher for people who love clean tiles and bold typography. Some of the things it has:
 
@@ -34,7 +34,7 @@ A launcher for people who love clean tiles and bold typography. Some of the thin
 
 1. Search the [open issues](https://github.com/metrov-apps/metrov-app/issues) first. If someone already reported it, add a 👍 or a comment with your phone model.
 2. If not, [open a bug report](https://github.com/metrov-apps/metrov-app/issues/new?template=bug_report.yml).
-3. Fill in your Metrov version, phone and Android version. A screen recording helps more than anything.
+3. Fill in your METROV version, phone and Android version. A screen recording helps more than anything.
 
 ## 💡 Have an idea?
 
@@ -74,4 +74,4 @@ Use Telegram or email for private things like purchase problems. Please don't se
 
 ---
 
-Thanks for using Metrov and helping make it better 💙
+Thanks for using METROV and helping make it better 💙

@@ -32,8 +32,8 @@ body:
   - type: input
     id: app-version
     attributes:
-      label: Metrov version
-      description: Settings > About in Metrov
+      label: METROV version
+      description: Settings > About in METROV
       placeholder: "2.3.2"
     validations:
       required: true

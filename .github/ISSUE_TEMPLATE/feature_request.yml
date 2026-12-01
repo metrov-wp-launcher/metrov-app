@@ -1,5 +1,5 @@
 name: 💡 Feature request
-description: An idea to make Metrov better
+description: An idea to make METROV better
 labels: ["enhancement"]
 body:
   - type: markdown
@@ -11,7 +11,7 @@ body:
     id: idea
     attributes:
       label: What's your idea?
-      description: Describe what you'd like Metrov to do.
+      description: Describe what you'd like METROV to do.
     validations:
       required: true
 

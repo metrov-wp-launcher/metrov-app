@@ -17,5 +17,5 @@ body:
   - type: input
     id: app-version
     attributes:
-      label: Metrov version (if it matters)
+      label: METROV version (if it matters)
       placeholder: "2.3.2"
