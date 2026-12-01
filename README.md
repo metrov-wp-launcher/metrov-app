@@ -1,6 +1,6 @@
-# 📱 Metrov: WP Launcher
+# 📱 Metrov Launcher
 
-Feedback, bug reports and feature requests for **Metrov: WP Launcher**, an Android launcher that brings back the tile-based look of Windows Phone.
+Feedback, bug reports and feature requests for **Metrov Launcher**, a tile-based home screen for Android with big type, flat colors and live tiles.
 
 <a href="https://play.google.com/store/apps/details?id=com.tuzkituan.metrov"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60"></a>
 
@@ -20,11 +20,11 @@ If your issue looks ignored, it probably isn't. Please be patient with me, and t
 
 ## 📌 What is Metrov?
 
-A launcher for people who miss the Metro UI. Some of the things it has:
+A launcher for people who love clean tiles and bold typography. Some of the things it has:
 
 - Live tiles in different sizes that you can arrange however you like
 - Action center with notifications
-- Smooth Metro style animations
+- Smooth, snappy animations
 - Accent colors, themes and many languages
 - And a lot more, with new stuff in most updates
 
@@ -32,18 +32,18 @@ A launcher for people who miss the Metro UI. Some of the things it has:
 
 ## 🐞 Found a bug?
 
-1. Search the [open issues](https://github.com/metrov-wp-launcher/metrov-app/issues) first. If someone already reported it, add a 👍 or a comment with your phone model.
-2. If not, [open a bug report](https://github.com/metrov-wp-launcher/metrov-app/issues/new?template=bug_report.yml).
+1. Search the [open issues](https://github.com/metrov-apps/metrov-app/issues) first. If someone already reported it, add a 👍 or a comment with your phone model.
+2. If not, [open a bug report](https://github.com/metrov-apps/metrov-app/issues/new?template=bug_report.yml).
 3. Fill in your Metrov version, phone and Android version. A screen recording helps more than anything.
 
 ## 💡 Have an idea?
 
-1. Look through the [existing requests](https://github.com/metrov-wp-launcher/metrov-app/issues?q=is%3Aissue+label%3Aenhancement). If it's there, 👍 it. I use the votes to decide what to build next.
-2. If it's new, [open a feature request](https://github.com/metrov-wp-launcher/metrov-app/issues/new?template=feature_request.yml).
+1. Look through the [existing requests](https://github.com/metrov-apps/metrov-app/issues?q=is%3Aissue+label%3Aenhancement). If it's there, 👍 it. I use the votes to decide what to build next.
+2. If it's new, [open a feature request](https://github.com/metrov-apps/metrov-app/issues/new?template=feature_request.yml).
 
 ## ❓ Just a question?
 
-The [Discord](https://discord.gg/HgN3HdQpxT) or [r/metrovlauncher](https://www.reddit.com/r/metrovlauncher/) is usually the fastest way. Other users often answer before I do. You can also [ask here](https://github.com/metrov-wp-launcher/metrov-app/issues/new?template=question.yml).
+The [Discord](https://discord.gg/HgN3HdQpxT) or [r/metrovlauncher](https://www.reddit.com/r/metrovlauncher/) is usually the fastest way. Other users often answer before I do. You can also [ask here](https://github.com/metrov-apps/metrov-app/issues/new?template=question.yml).
 
 More details on writing a good report are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -74,4 +74,4 @@ Use Telegram or email for private things like purchase problems. Please don't se
 
 ---
 
-Thanks for using Metrov and helping bring Metro back to Android 💙
+Thanks for using Metrov and helping make it better 💙

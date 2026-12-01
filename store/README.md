@@ -1,7 +1,7 @@
 # METROV Store catalogue
 
 METROV's Store app reads `catalog.json` from this folder at
-`https://raw.githubusercontent.com/metrov-wp-launcher/metrov-app/main/store/` and caches it on the
+`https://raw.githubusercontent.com/metrov-apps/metrov-app/main/store/` and caches it on the
 phone. Push a change here and phones pick it up the next time the Store is opened, a few minutes
 later at most (GitHub caches the file for about five minutes); the Store tile checks every 12 hours,
 and refresh fetches at once. No METROV release is needed.

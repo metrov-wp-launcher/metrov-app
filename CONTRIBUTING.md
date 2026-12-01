@@ -23,7 +23,7 @@ The more I can reproduce it, the faster I can fix it. Try to include:
 ## Writing a good feature request
 
 - Tell me the problem, not only the solution. "I want X because I keep doing Y" helps me find the best way to do it.
-- If it's something Windows Phone had, a screenshot or video of the original is gold.
+- If you saw it somewhere else, a screenshot or video of how it worked there is gold.
 - Check if it's already requested and 👍 it instead of making a new one. The number of 👍 is how I decide what to work on next.
 
 ## A few rules
