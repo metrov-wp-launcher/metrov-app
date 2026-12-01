@@ -32,18 +32,18 @@ A launcher for people who love clean tiles and bold typography. Some of the thin
 
 ## 🐞 Found a bug?
 
-1. Search the [open issues](https://github.com/metrov-apps/metrov-app/issues) first. If someone already reported it, add a 👍 or a comment with your phone model.
-2. If not, [open a bug report](https://github.com/metrov-apps/metrov-app/issues/new?template=bug_report.yml).
+1. Search the [open issues](https://github.com/metrov-apps/metrov-launcher/issues) first. If someone already reported it, add a 👍 or a comment with your phone model.
+2. If not, [open a bug report](https://github.com/metrov-apps/metrov-launcher/issues/new?template=bug_report.yml).
 3. Fill in your METROV version, phone and Android version. A screen recording helps more than anything.
 
 ## 💡 Have an idea?
 
-1. Look through the [existing requests](https://github.com/metrov-apps/metrov-app/issues?q=is%3Aissue+label%3Aenhancement). If it's there, 👍 it. I use the votes to decide what to build next.
-2. If it's new, [open a feature request](https://github.com/metrov-apps/metrov-app/issues/new?template=feature_request.yml).
+1. Look through the [existing requests](https://github.com/metrov-apps/metrov-launcher/issues?q=is%3Aissue+label%3Aenhancement). If it's there, 👍 it. I use the votes to decide what to build next.
+2. If it's new, [open a feature request](https://github.com/metrov-apps/metrov-launcher/issues/new?template=feature_request.yml).
 
 ## ❓ Just a question?
 
-The [Discord](https://discord.gg/HgN3HdQpxT) or [r/metrovlauncher](https://www.reddit.com/r/metrovlauncher/) is usually the fastest way. Other users often answer before I do. You can also [ask here](https://github.com/metrov-apps/metrov-app/issues/new?template=question.yml).
+The [Discord](https://discord.gg/HgN3HdQpxT) or [r/metrovlauncher](https://www.reddit.com/r/metrovlauncher/) is usually the fastest way. Other users often answer before I do. You can also [ask here](https://github.com/metrov-apps/metrov-launcher/issues/new?template=question.yml).
 
 More details on writing a good report are in [CONTRIBUTING.md](CONTRIBUTING.md).
 

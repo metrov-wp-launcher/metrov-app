@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time. Please search the [existing issues](https://github.com/metrov-apps/metrov-app/issues?q=is%3Aissue) first, someone might already have reported it.
+        Thanks for taking the time. Please search the [existing issues](https://github.com/metrov-apps/metrov-launcher/issues?q=is%3Aissue) first, someone might already have reported it.
 
   - type: textarea
     id: what-happened
