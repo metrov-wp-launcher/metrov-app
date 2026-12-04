@@ -535,7 +535,9 @@
         "screenshots/fimie/filters.webp",
         "screenshots/fimie/roll.webp"
       ],
-      "status": "soon",
+      "status": "live",
+      "versionCode": 16,
+      "version": "1.3.0",
       "added": "2026-11-20",
       "url": "https://tuzkituan.dev/fimie"
     },
